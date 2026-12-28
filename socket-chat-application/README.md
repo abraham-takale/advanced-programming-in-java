@@ -3,6 +3,7 @@
 A real-time, multi-user chat application using a client-server architecture over TCP/IP.
 
 ## Features
+
 - Multiple users connected at the same time (tested with 6)
 - Real-time messaging
 - One thread per client
@@ -10,6 +11,7 @@ A real-time, multi-user chat application using a client-server architecture over
 - Handles unexpected disconnections
 
 ## How to run
+
 ```bash
 cd src
 javac *.java
@@ -24,7 +26,8 @@ Type `/quit` to leave.
 
 ## Screenshots
 
-![Server with users joined](screenshots/1-server-users-joined.png)
+![Server with users joined](screenshots/2-unexpected-disconnect.png)
 
+![Server with users joined](screenshots/1-server-users-joined.png)
 
 See the `screenshots` folder.
