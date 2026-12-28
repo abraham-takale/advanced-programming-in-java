@@ -23,4 +23,8 @@ To connect from another computer on the same network, use the server's IP addres
 Type `/quit` to leave.
 
 ## Screenshots
+
+![Server with users joined](screenshots/1-server-users-joined.png)
+
+
 See the `screenshots` folder.
